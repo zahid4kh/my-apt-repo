@@ -59,20 +59,20 @@ Priority: optional
 Description: Simple and minimalistic password generator
 
 Package: qode
-Version: 2.1.1
+Version: 2.2.0
 Architecture: amd64
 Maintainer: Zahid Khalilov <halilzahid@gmail.com>
-Installed-Size: 18272
+Installed-Size: 22788
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.4.0), libqt6dbus6t64 (>= 6.4.0), libqt6gui6t64 (>= 6.4.0), libqt6multimedia6 (>= 6.2.1), libqt6multimediawidgets6 (>= 6.2.1), libqt6network6t64 (>= 6.1.2), libqt6webenginecore6 (>= 6.3.0), libqt6webenginecore6-bin (>= 6.3.0), libqt6webenginewidgets6 (>= 6.2.2), libqt6widgets6t64 (>= 6.4.0), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4), tar (>= 1.29)
 Recommends: git
 Suggests: clangd, clang-format
 Conflicts: qode-bundled, qode-bundled-noweb
 Replaces: qode-bundled, qode-bundled-noweb
-Filename: pool/main/q/qode/qode_2.1.1_amd64.deb
-Size: 5734064
-MD5sum: 52225258a6d6caa177f67d0b92fe4c10
-SHA1: 4e697eb25e901c2b8397901264a31a2f0a5c83da
-SHA256: c70a00cf0a00120d05dc6cbc5c7976fa4500644bd4812edf137c21880d20f7e9
+Filename: pool/main/q/qode/qode_2.2.0_amd64.deb
+Size: 7183926
+MD5sum: 0667d812ee4d9690bd6ba080ad05e9aa
+SHA1: 9e7070838811a2c5a56c4826fd272ab6e2a5412a
+SHA256: 58fc437a26ee249f8f4ef106d6c2b9037982ff31919e809ca3d6a25c39d83084
 Section: editors
 Priority: optional
 Homepage: https://github.com/zahid4kh/QODE

@@ -4,45 +4,45 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sun, 15 Nov 2026 17:56:55 +0000
+Date: Fri, 27 Nov 2026 20:47:39 +0000
 Description: Zahid Khalilov's Application Repository
 Label: Zahid's Debian Apps Repository
 Origin: Zahid Khalilov
 Suite: stable
 Version: 1.0
 MD5Sum:
- bd219374db7a0be7dfb56ecb3a9752f6             2008 Release
- 7147e6ddff831c0bee23bb427fd09037             5772 main/binary-amd64/Packages
- 76fd375ff1805e321ac99b2b1c0dbccc             2379 main/binary-amd64/Packages.bz2
- c71e1e58e7a26be832bd1c68e2b239c9             2154 main/binary-amd64/Packages.gz
+ 08d2ab775c07e79bec10d15d6f77ba8c             2008 Release
+ f6dc8171251301043af406fe35f0f281             5772 main/binary-amd64/Packages
+ 1bab83fd00e0d85e9c724045dd05b41a             2372 main/binary-amd64/Packages.bz2
+ f978e89af0b0f1f0e3ffc49340a63e57             2163 main/binary-amd64/Packages.gz
 SHA1:
- 42c900303fd320176e057ab2d03c1f0b645cd818             2008 Release
- 9d3cd59c5d13e822abf01bdebc44db8a24f61f4f             5772 main/binary-amd64/Packages
- 2bde0157ede2502f5b91d727368cec610ddeca05             2379 main/binary-amd64/Packages.bz2
- ed4ee01eec598d5fa49bb668f225f80a6507a181             2154 main/binary-amd64/Packages.gz
+ 8ba1b1e7935f7fd56e91ab6fb5d0c088f0fb4cff             2008 Release
+ 5f4d820133c529ef8e7193eee2c256cc769d8331             5772 main/binary-amd64/Packages
+ 61fdadd0548cc3dc5585ddeb6ce734d723a58b65             2372 main/binary-amd64/Packages.bz2
+ ae40538fa9792eba92e7c5308b7db43ac6182160             2163 main/binary-amd64/Packages.gz
 SHA256:
- c5d2098e8514e2c0d5ee86d507c220195acb99edfd181a3523b768ea3a2f91c7             2008 Release
- adbfddda7c7a6e19b56af6cf67c6ddd20b3b109e14728368a93b0f60308110bc             5772 main/binary-amd64/Packages
- f5016da2b26b9f93a4362c6b7e8393e2e43552871fb7cb34821baa3c52351549             2379 main/binary-amd64/Packages.bz2
- 300d2841b1cd4c4fea7e51c1f890f81b816448df63a439d7e68f76744ea8d159             2154 main/binary-amd64/Packages.gz
+ c65571e9bffb2c468704ffccf63ed101947987b2c61c4a3219fc0ab88cb4a96d             2008 Release
+ 8bff31e4f7329569a5209cff9e8aae42df95a95a0012ed1bb1e9206064ebeaea             5772 main/binary-amd64/Packages
+ 491e5d69bbddaf6c611f3bd51032dae35b0b3d50b18b71fb16a59e676d869ab4             2372 main/binary-amd64/Packages.bz2
+ d193bee3f0c1d12e112ca1312843404d734e5d1ac714a67fb0142fd48524c110             2163 main/binary-amd64/Packages.gz
 SHA512:
- 2685ce4f699eb32b92f0a455ed6903e234aa5d35215b3b368589fd67f407a8d655f7b7e2a46b9f06552328f49ff0d2dd15944c0bc2d4160deec8c4490fc52161             2008 Release
- d35f7db6750ed46a798265bca5777a6748063e606db0ed8c66170663cde35b0804e73ffc23c8d0431adfc411f40fc54d929aa304770988a4e0facf30888968d9             5772 main/binary-amd64/Packages
- e536b1c6a75f011c0f0502465339841365deaa14cf309b20f94c87a30978944a3cd59b7b5c4edfa80e7c9683e28f78faaf9d09578fb5e0e3629d010dc9b7b7cc             2379 main/binary-amd64/Packages.bz2
- dad69cd26cf0c25a6e769034ec3bd01b3b4300d8044a215a4839bb4167caab60424c7ced1d743b5b4a4d1801a6ed1fa901a5f645a638a4010e4e9dbdf2371d58             2154 main/binary-amd64/Packages.gz
+ 4ddc6b10b22a4d2b5ccfc4998b212d13a01245641ec6ce7326be0a991e4a63b087fdc2e54c24f39116cb1fca155c54fe05a7c705d71734666db33f7858050d9d             2008 Release
+ 5dcaa14b142e92c90dad70126d09167077e1e6c2ea448328a7ac5435726b92fa692e9713324cfe83689f9c5c6e2d9c11ee57ea870d619add8a9fd1f7bfbbecbe             5772 main/binary-amd64/Packages
+ 0f6a560437f960ab514c236421a964fd3abf912405e8f7bd8ca3b6b38faa8717659ef6c681f22dd7602d3b27e62e06ba7d05b5e358c82403867ffdb67828d9b0             2372 main/binary-amd64/Packages.bz2
+ 43ed963e9dcff5846c35bd5b7e2c102e742c9de94f5615a6e7317477e897ed73c0377356c8c74bcde6d091169e3b1c626334dc075d1baf13bd84b98912081b0e             2163 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE9sG7CMgTjSNKVNPTCUDxRJMW3jcFAmr58mgACgkQCUDxRJMW
-3jfUQA//bL6f6EuKns9FDcHs7AF1Uts8Ny02OCbAMt3sMqhMXrGxCIndxM9sBUp6
-KtHpx6VhvxBmqX+MkNUMGOBqJ4CC7HXe/uxnzObamN636ajT3rQojHSGHP14EiIf
-7BHkPCaJlReaR28LjJsFOpvaBRhVNERXak9KghmY16c0TRT7kIAgM+49I5dy84TD
-rHDwvYQLhhYjJonyvmyh4alYjtzoCSlkmvKJpN6hoeoe9t4Ur0J9FTPc4Co2q4Ll
-LmkbqKOGQwTmFQLwiNW3ceQwZPpFM5UQZ1waYQyUtj0jK9STlbaSFccTHcP/6Ajd
-gqhxDkqwd2m0AxTwfwnpy4060oqx9CtwObpU4At8Gy8mNzZUexsfn2Q57zZY2EXh
-BCs9u9xhPFlP0X2UI4NGW1QbsQZ7DYZ83/SXRfGd9x2QUgBfJhdnaydV3czLO7Nu
-e3DvW5CXoQlV3mFP/sV80PV205XlSYqPGi0DBTH5GxMc5ACq0bwM+cNLQ7lxeg2p
-Ha5kXGizRsqB9ho/jm5snyAX4LgToGeWzLALHuH0YDeluAHhw0iOknRGlQP6HMeA
-irZhhbelcXrpxbU8cZyp4oOq5iQhvTYZjJ711Yl5LUsXcJLB+0erj48wrPw33cGx
-S2g5sCxCIpwdyfmGwvKQdfOpOXjuYVclC48mMFLq9KvpHP+fg6I=
-=2HqC
+iQIzBAEBCgAdFiEE9sG7CMgTjSNKVNPTCUDxRJMW3jcFAmsJ7GwACgkQCUDxRJMW
+3jeo9w//WauvX4hXN8F5pLNJpwhw5/azX1tvot4AUkkk81I6LfOfNMxmEovEZ5dF
+r+quvezUfo05JwKu7vBivaNGf6Olhlay2XcBytehjooqBTOromL9OiwB5U6DQgfC
+wCcSFj77L2XrhZjXy/Fceooo96WVPWNg097E1S50t0iDwnBw/hRb7P45aX3BXyKF
+/tRShkd9ksi/IFLFXp1JiPdbM8O5L6uk8sfVI48RLZQmCtAyH2kwaM4S4j1W/DMT
+QjgY1Z2iWMvC3wJE1ksRhFXI76xKOvGsMzmHh9cl6QN8HN6b+qIEYsxej4Wpp335
+2M9d/Rsw91WMqVl2ugO0jf0WhdVhx9gaSFIzVKLfd8fbTh/A9/i1yqKJ6Bgamade
+M0/TueOGQqvaLAiQP/vTnwPwPBXZTtIuq6zokzhkRnDfcl0HszzPyeOj6QZadHRp
+/1ASkIzcrsD7JumgsLAkEMg6ydLzVh12GZiOm+wJOz3SSP6sc29FhpmlGxv1POog
+ALgapsswrT2NOBA/3xyFGSynyHEv1QNRASkRTHXzEa+vpJJ7pSQb32QWHRhY8HOq
+UI8QW1upItIPsy6kcseEfpXr+/oBj/j409LvuvGZ9/2Y9QoaIljNdtpTiMzDXDtk
+YYXbf5zfMwMJnJIPt0QDTulobi4JwP92uZ28Pp7vNISPf51HMzk=
+=weLa
 -----END PGP SIGNATURE-----
