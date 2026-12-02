@@ -1,29 +1,29 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Fri, 27 Nov 2026 20:47:39 +0000
+Date: Wed, 02 Dec 2026 21:28:02 +0000
 Description: Zahid Khalilov's Application Repository
 Label: Zahid's Debian Apps Repository
 Origin: Zahid Khalilov
 Suite: stable
 Version: 1.0
 MD5Sum:
- 08d2ab775c07e79bec10d15d6f77ba8c             2008 Release
- f6dc8171251301043af406fe35f0f281             5772 main/binary-amd64/Packages
- 1bab83fd00e0d85e9c724045dd05b41a             2372 main/binary-amd64/Packages.bz2
- f978e89af0b0f1f0e3ffc49340a63e57             2163 main/binary-amd64/Packages.gz
+ 4abd99b63a81ab74acae2d8721da5965             2008 Release
+ 2b8cc49f75984dec9565c27b4d5b810d             5772 main/binary-amd64/Packages
+ 9773589c1c47242059bca785dca19cc7             2373 main/binary-amd64/Packages.bz2
+ 459fd838618c2d0699e0b717e8f9e4e1             2162 main/binary-amd64/Packages.gz
 SHA1:
- 8ba1b1e7935f7fd56e91ab6fb5d0c088f0fb4cff             2008 Release
- 5f4d820133c529ef8e7193eee2c256cc769d8331             5772 main/binary-amd64/Packages
- 61fdadd0548cc3dc5585ddeb6ce734d723a58b65             2372 main/binary-amd64/Packages.bz2
- ae40538fa9792eba92e7c5308b7db43ac6182160             2163 main/binary-amd64/Packages.gz
+ 39a945296be1fc98f68ef478e057f5346178313e             2008 Release
+ 36d032b330b988c74de9536a07a0c82f8cec9baa             5772 main/binary-amd64/Packages
+ 8125c3d598778ad996a9605300978a1ee4c2bbd2             2373 main/binary-amd64/Packages.bz2
+ a7e1473558f50f94b81190c2963e3501889d35c3             2162 main/binary-amd64/Packages.gz
 SHA256:
- c65571e9bffb2c468704ffccf63ed101947987b2c61c4a3219fc0ab88cb4a96d             2008 Release
- 8bff31e4f7329569a5209cff9e8aae42df95a95a0012ed1bb1e9206064ebeaea             5772 main/binary-amd64/Packages
- 491e5d69bbddaf6c611f3bd51032dae35b0b3d50b18b71fb16a59e676d869ab4             2372 main/binary-amd64/Packages.bz2
- d193bee3f0c1d12e112ca1312843404d734e5d1ac714a67fb0142fd48524c110             2163 main/binary-amd64/Packages.gz
+ 7e42f6e4bbf41672dcb5500821fd44327aa5d79f7ff0858abf005d2b18ecbf49             2008 Release
+ fddb99b8cd3dfc494bd1727adea0ac50855ce28017d7f7d9478833cabb5cb27a             5772 main/binary-amd64/Packages
+ 4f965ae81e88259ca38048c9288e85544237fb0ce320011d90a73f136f2669a6             2373 main/binary-amd64/Packages.bz2
+ 55a7ebbfd90abb23a08df12091ad555e29b6c31102a05cb28209e226eaf03117             2162 main/binary-amd64/Packages.gz
 SHA512:
- 4ddc6b10b22a4d2b5ccfc4998b212d13a01245641ec6ce7326be0a991e4a63b087fdc2e54c24f39116cb1fca155c54fe05a7c705d71734666db33f7858050d9d             2008 Release
- 5dcaa14b142e92c90dad70126d09167077e1e6c2ea448328a7ac5435726b92fa692e9713324cfe83689f9c5c6e2d9c11ee57ea870d619add8a9fd1f7bfbbecbe             5772 main/binary-amd64/Packages
- 0f6a560437f960ab514c236421a964fd3abf912405e8f7bd8ca3b6b38faa8717659ef6c681f22dd7602d3b27e62e06ba7d05b5e358c82403867ffdb67828d9b0             2372 main/binary-amd64/Packages.bz2
- 43ed963e9dcff5846c35bd5b7e2c102e742c9de94f5615a6e7317477e897ed73c0377356c8c74bcde6d091169e3b1c626334dc075d1baf13bd84b98912081b0e             2163 main/binary-amd64/Packages.gz
+ d4f9f5f40babc592ffa6817df71e307665b222855be4273f7f19e3c0cecaa90a5006a39f251008ebcb9f4d1196b551bc0d529f6be0d9edb4a38ebf94b8160285             2008 Release
+ 48f0a789f59ffdb07d695281336cf846c4fda4ad7c58f5b43f237c7f7a40380900ba635766fbe61553353a22ddd5711eb1f3af927ba48350464ea19f3b63674f             5772 main/binary-amd64/Packages
+ 38544b9b06d1ded50e2a67bf3505b4cc05df260900419480fdfff9802479c83bc3c6c677896b4b4fd40ab62141318ade861fe2afe5bf1294d7f2104f41659af2             2373 main/binary-amd64/Packages.bz2
+ d463aef22b552b13ecb4e2c90324b7e9c2643485cea1169ed93bd96734b5898f7266a934196168b0cab193656e2f6995a939204e3c1a75bbed9540312c649468             2162 main/binary-amd64/Packages.gz
