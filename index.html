@@ -19,7 +19,7 @@
         </header>
 
         <div id="home-page" class="page active">
-            <p>Welcome to my personal APT repository hosting custom applications built with modern technologies.</p>
+            <p>Welcome to my personal APT repository. It hosts QODE, a lightweight native code editor.</p>
 
             <h2>⚡ Quick Installation</h2>
             <div class="warning">
@@ -36,16 +36,16 @@
             </div>
 
             <h3>3. Update & Install</h3>
-            <div class="command">sudo apt update<br>sudo apt install composefordesktop qode kached markdownify pwdgen sumpdf
+            <div class="command">sudo apt update<br>sudo apt install qode
             </div>
 
             <div class="success">
-                <strong>Success!</strong> You can now launch applications from your applications menu or terminal.
+                <strong>Success!</strong> You can now launch QODE from your applications menu or terminal.
             </div>
 
             <h2>🗑️ Uninstalling</h2>
-            <h3>Remove Applications</h3>
-            <div class="command">sudo apt remove composefordesktop qode kached markdownify pwdgen sumpdf</div>
+            <h3>Remove QODE</h3>
+            <div class="command">sudo apt remove qode</div>
 
             <h3>Remove Repository</h3>
             <div class="command">sudo rm /etc/apt/sources.list.d/zahid-apps.list<br>sudo rm
@@ -62,16 +62,6 @@
         <div id="apps-page" class="page">
             <h2>🚀 Available Applications</h2>
             <div class="app-grid">
-                <div class="app-card" onclick="showAppDetails('composefordesktop')">
-                    <h3>Compose for Desktop Wizard</h3>
-                    <p>Project generator for creating Kotlin Compose for Desktop applications with advanced features</p>
-                    <div class="tech-stack">
-                        <span class="badge">Kotlin</span>
-                        <span class="badge">Compose Desktop</span>
-                        <span class="badge">Project Generator</span>
-                    </div>
-                </div>
-
                 <div class="app-card" onclick="showAppDetails('qode')">
                     <h3>QODE</h3>
                     <p>Lightweight native code editor with integrated terminal, Git, language servers and a web dev server</p>
@@ -81,55 +71,10 @@
                         <span class="badge">Code Editor</span>
                     </div>
                 </div>
-
-                <div class="app-card" onclick="showAppDetails('kached')">
-                    <h3>Kached</h3>
-                    <p>Code snippet manager with syntax highlighting for 17+ programming languages</p>
-                    <div class="tech-stack">
-                        <span class="badge">Kotlin</span>
-                        <span class="badge">Compose Desktop</span>
-                        <span class="badge">Offline</span>
-                    </div>
-                </div>
-
-                <div class="app-card" onclick="showAppDetails('markdownify')">
-                    <h3>Markdownify</h3>
-                    <p>Desktop markdown editor with live preview and multiple file tabs</p>
-                    <div class="tech-stack">
-                        <span class="badge">Kotlin</span>
-                        <span class="badge">Compose Desktop</span>
-                        <span class="badge">Live Preview</span>
-                    </div>
-                </div>
-
-                <div class="app-card" onclick="showAppDetails('pwdgen')">
-                    <h3>PwdGen</h3>
-                    <p>Secure password generator with customizable options and modern UI</p>
-                    <div class="tech-stack">
-                        <span class="badge">Kotlin</span>
-                        <span class="badge">Compose Desktop</span>
-                        <span class="badge">Security</span>
-                    </div>
-                </div>
-
-                <div class="app-card" onclick="showAppDetails('sumpdf')">
-                    <h3>SumPDF</h3>
-                    <p>PDF tool for combining, splitting, and converting various file formats</p>
-                    <div class="tech-stack">
-                        <span class="badge">Kotlin</span>
-                        <span class="badge">Compose Desktop</span>
-                        <span class="badge">PDF</span>
-                    </div>
-                </div>
             </div>
         </div>
 
-        <div id="composefordesktop-details" class="page app-details"></div>
         <div id="qode-details" class="page app-details"></div>
-        <div id="kached-details" class="page app-details"></div>
-        <div id="markdownify-details" class="page app-details"></div>
-        <div id="pwdgen-details" class="page app-details"></div>
-        <div id="sumpdf-details" class="page app-details"></div>
 
         <footer>
             <p><small>© 2025 Zahid Khalilov | Built with ❤️</small></p>
