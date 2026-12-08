@@ -1,63 +1,3 @@
-Package: composefordesktop
-Version: 1.2.0
-Architecture: all
-Maintainer: Zahid Khalilov <halilzahid@gmail.com>
-Depends: default-jre | java17-runtime | openjdk-17-jre
-Filename: pool/main/cfd/composefordesktop/composefordesktop_1.2.0.deb
-Size: 26821848
-MD5sum: 95f6ad4c76c2e074bf3ad55563adffc6
-SHA1: 2fa7d84116b705a4c2d314b97f23105e3474617c
-SHA256: 70e286e32453bd660518add19ce11cd251cd164c449c9e12d60e2c12a3062fdc
-Description: Compose for Desktop Wizard provides a friendly user interface for creating and managing Compose for Desktop applications. It includes features for project setup, UI configuration management, and build automation.
-
-Package: kached
-Version: 1.0.1-1
-Architecture: amd64
-Maintainer: Zahid Khalilov <halilzahid@gmail.com>
-Installed-Size: 116688
-Depends: libasound2t64, libbrotli1, libbsd0, libbz2-1.0, libc6, libexpat1, libfontconfig1, libfreetype6, libgcc-s1, libgif7, libgl1, libglib2.0-0t64, libglvnd0, libglx0, libgraphite2-3, libharfbuzz0b, libjpeg-turbo8, liblcms2-2, libmd0, libpcre2-8-0, libpng16-16t64, libstdc++6, libx11-6, libxau6, libxcb1, libxdmcp6, libxext6, libxi6, libxrender1, libxtst6, xdg-utils, zlib1g
-Provides: kached
-Filename: pool/main/k/kached/kached_1.0.1.deb
-Size: 41409084
-MD5sum: 5191fd0104bae7091613708037bba5c3
-SHA1: a7b33bb86dba7305b16a44a583d9b5ddb1f57dff
-SHA256: f7616b5a5cb6440f09529b55bdf9f6d8c00d83c5295965a4e50a0ce2a5a22bf3
-Section: misc
-Priority: optional
-Description: Code snippet manager desktop app
-
-Package: markdownify
-Version: 1.0.2-1
-Architecture: amd64
-Maintainer: Zahid Khalilov <halilzahid@gmail.com>
-Installed-Size: 116095
-Depends: libasound2t64, libbrotli1, libbsd0, libbz2-1.0, libc6, libexpat1, libfontconfig1, libfreetype6, libgcc-s1, libgif7, libgl1, libglib2.0-0t64, libglvnd0, libglx0, libgraphite2-3, libharfbuzz0b, libjpeg-turbo8, liblcms2-2, libmd0, libpcre2-8-0, libpng16-16t64, libstdc++6, libx11-6, libxau6, libxcb1, libxdmcp6, libxext6, libxi6, libxrender1, libxtst6, xdg-utils, zlib1g
-Provides: markdownify
-Filename: pool/main/m/markdownify/markdownify_1.0.2.deb
-Size: 40715000
-MD5sum: 38aad035aef087cd4e91efb6ea6aa4fa
-SHA1: 84f96919db8008b3f7868fd22f5e87444ab7aa6e
-SHA256: 17f42583993bf56339bd52098c8e72dd5c580a9452a89ac55d39801580ac0289
-Section: misc
-Priority: optional
-Description: A powerful desktop markdown editor with live preview
-
-Package: pwdgen
-Version: 2.0.0-1
-Architecture: amd64
-Maintainer: Zahid Khalilov <halilzahid@gmail.com>
-Installed-Size: 113711
-Depends: libasound2t64, libbrotli1, libbsd0, libbz2-1.0, libc6, libexpat1, libfontconfig1, libfreetype6, libgcc-s1, libgif7, libgl1, libglib2.0-0t64, libglvnd0, libglx0, libgraphite2-3, libharfbuzz0b, libjpeg-turbo8, liblcms2-2, libmd0, libpcre2-8-0, libpng16-16t64, libstdc++6, libx11-6, libxau6, libxcb1, libxdmcp6, libxext6, libxi6, libxrender1, libxtst6, xdg-utils, zlib1g
-Provides: pwdgen
-Filename: pool/main/p/pwdgen/pwdgen-2.0.0.deb
-Size: 38681320
-MD5sum: 5a3a93e91ae9844e1801759ae89298a7
-SHA1: 15a22ada133323407a7b7124d97e42ae99ab825a
-SHA256: d6444cbcce6604918cb4bf91411d1b55617c5dc3278ba34c6681f26d81aef8c3
-Section: misc
-Priority: optional
-Description: Simple and minimalistic password generator
-
 Package: qode
 Version: 2.3.0
 Architecture: amd64
@@ -89,20 +29,4 @@ Description: Native Qt 6 code editor with a built-in coding chat, terminal and L
  Language servers are never bundled. Removing the package deletes QODE's
  settings, per-project data and downloaded servers for all users; use
  qode-remove-lsp to list or remove language servers.
-
-Package: sumpdf
-Version: 1.3.1-1
-Architecture: amd64
-Maintainer: Zahid Khalilov <halilzahid@gmail.com>
-Installed-Size: 132328
-Depends: libasound2t64, libbrotli1, libbsd0, libbz2-1.0, libc6, libexpat1, libfontconfig1, libfreetype6, libgcc-s1, libgif7, libgl1, libglib2.0-0t64, libglvnd0, libglx0, libgraphite2-3, libharfbuzz0b, libjpeg-turbo8, liblcms2-2, libmd0, libpcre2-8-0, libpng16-16t64, libstdc++6, libx11-6, libxau6, libxcb1, libxdmcp6, libxext6, libxi6, libxrender1, libxtst6, xdg-utils, zlib1g
-Provides: sumpdf
-Filename: pool/main/s/sumpdf/sumpdf_1.3.1.deb
-Size: 56005534
-MD5sum: 4addaa79e63a0441abe74f02e4309aad
-SHA1: fca8fd0d0a8dd232fa19b738431d674b583d7a18
-SHA256: d3f28b39c5978f6e32231041dfe667ddbfc9ee5bf1c8869c3c1ab8a10c6d5e2c
-Section: misc
-Priority: optional
-Description: Tool for combining PDFs into one and converting various file types into PDF format
 
